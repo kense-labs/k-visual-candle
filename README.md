@@ -1,6 +1,6 @@
 # k-visual-candle
 
-K1374 · 蜡烛图 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1374 · 蜡烛图 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 金融 K 线蜡烛图 OHLC 几何校验与实体计算器，严格校验 `low <= min(open,close)` 且 `high >= max(open,close)` 并区分阳线/阴线。
 
@@ -11,7 +11,7 @@ K1374 · 蜡烛图 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import visual_candle;`：
 
 ```sh
-k add kense-labs/k-visual-candle --version "^0.1.0"
+k add kense-labs/k-visual-candle --version "^0.1.1"
 k lock
 k audit
 ```
