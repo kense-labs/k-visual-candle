@@ -11,5 +11,8 @@ fn main() {
 
     let bear = visual_candle::draw_candle(115, 120, 90, 100);
     assert(bear.ok && !bear.bullish && bear.body_h == 15);
+    assert(visual_candle::candle_diagnostic(0) == "ok");
+    assert(visual_candle::candle_diagnostic(1) == "invalid_ohlc_envelope");
+    assert(visual_candle::candle_diagnostic(99) == "unknown_error");
     print("E2E OK");
 }
