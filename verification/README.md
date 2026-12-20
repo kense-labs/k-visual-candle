@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `b53f0ae89bd2d069c34497c1d97f94546e22008f`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `241ddccb24b74056e9ed67e86d25a114ec0ed63d`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为金融 K 线蜡烛图 OHLC 几何校验与实体计算器，严格校验 `low <= min(open,close)` 且 `high >= max(open,close)` 并区分阳线/阴线。
 - [独立判据及枚举](model.k) 生成 24 个观察值，期望为真的有 11 个，为假的有 13 个。
 - 输入边界为OHLC 四价组合共 48 组蜡烛图合法性与实体高度验证。
