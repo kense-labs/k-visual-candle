@@ -1,0 +1,8 @@
+{
+  "scope": "金融 K 线蜡烛图 OHLC 几何校验与实体计算器，严格校验 `low <= min(open,close)` 且 `high >= max(open,close)` 并区分阳线/阴线。",
+  "domain": "OHLC 四价组合共 48 组蜡烛图合法性与实体高度验证。",
+  "mutant": [
+    "    if high < hi_body || low > lo_body {",
+    "    if high < low {"
+  ]
+}
