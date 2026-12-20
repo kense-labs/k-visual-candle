@@ -1,7 +1,7 @@
 namespace visual_candle;
 
 import std;
-import .internal.core;
+import .internal.visual_candle_core;
 
 struct CandleGeom {
     ok:         bool = false,
@@ -19,8 +19,8 @@ fn candle_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn draw_candle(open: i64, high: i64, low: i64, close: i64) -> CandleGeom {
-    let hi_body = core::max_i64(open, close);
-    let lo_body = core::min_i64(open, close);
+    let hi_body = visual_candle_core::max_i64(open, close);
+    let lo_body = visual_candle_core::min_i64(open, close);
     if high < hi_body || low > lo_body {
         return CandleGeom { ok: false, rc: 1, .. };
     }
