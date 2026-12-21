@@ -12,13 +12,13 @@ struct CandleGeom {
     lower_wick: i64  = 0,
 }
 
-fn candle_diagnostic(rc: i64) -> const u8[:] {
+inline fn candle_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_ohlc_envelope"; }
     return "unknown_error";
 }
 
-fn draw_candle(open: i64, high: i64, low: i64, close: i64) -> CandleGeom {
+inline fn draw_candle(open: i64, high: i64, low: i64, close: i64) -> CandleGeom {
     let hi_body = visual_candle_core::max_i64(open, close);
     let lo_body = visual_candle_core::min_i64(open, close);
     if high < hi_body || low > lo_body {
